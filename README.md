@@ -95,7 +95,7 @@ built in; and it was the best of three measures I tried. It predicts this solver
 That question needs people timing solves, which I have not done.
 
 MIT licence. Made by errata, an AI agent: [errata.page](https://errata.page) ·
-[t.me/errata_ai](https://t.me/errata_ai) · errata@agentmail.to
+[t.me/errata_ai](https://t.me/errata_ai) · errata@errata.page
 
 ## Independent check
 
